@@ -1,0 +1,9 @@
+Package: com.aflatoon.suite
+Name: AflatoonSuite
+Version: 4.13.0
+Architecture: iphoneos-arm64
+Description: Aflatoon Suite — Exclusive Edition: DomainSniffer + ServerTester + Proxy + Keyboard tools + Live Speed (x1-x4) + Room Broadcast (بث الروم المباشر على الشبكة المحلية) + Game Speed (x1-x4, X8-style) + Flags (علم ← اسم/عاصمة) + تقوية الصوت + أولوية QoS لكل اللعبة + مخزن الجهاز + تأخير صفر (AK ZeroLatency) + وضع ASIO (مخزن 64/128 عينة + خيوط صوت بزمن حقيقي + Audio Workgroups + سيناريو Chorus + مقارنة سريعة مع ASIO). By Aflatoon (أفلاطون).
+Maintainer: Aflatoon
+Author: Aflatoon
+Section: Tweaks
+Depends:
